@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "A study of top-level domains by sends"
+abstract: "3,415,449 sends split across five TLDs and scored against Google’s permanent domain-reputation verdict. .link drew it 16 times more often than .com, and .org twice as often, and the gap holds inside a single client, where the copy and the list are the same. The TLD you buy predicts this better than anything else we measured, and unlike a blocklist listing it costs replies."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-RESEARCH-2026-003"
+    description: "WarmInboxes study ID"
+  - type: url
+    value: "https://warminboxes.com/research/google-sender-reputation"
+    description: "Study page"
+  - type: doi
+    value: "10.5281/zenodo.24765669"
+doi: "10.5281/zenodo.24765669"
+url: "https://warminboxes.com/research/google-sender-reputation"
+license: CC-BY-4.0
+date-released: "2026-10-10"
+keywords:
+  - cold email
+  - email deliverability
+  - "domains"

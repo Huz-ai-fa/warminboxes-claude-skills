@@ -1,0 +1,53 @@
+{
+  "id": "WI-PLAYBOOK-2026-001",
+  "metadata": {
+    "title": "The 2026 Inboxing Playbook (WI-PLAYBOOK-2026-001)",
+    "upload_type": "publication",
+    "publication_type": "report",
+    "description": "<p>A clean operator guide for building cold email infrastructure that survives longer, routes smarter, and keeps campaigns out of spam.</p><p>Playbook ID: WI-PLAYBOOK-2026-001. An operator guide from WarmInboxes, written from running cold email sending fleets. The page, https://warminboxes.com/inboxing-playbook, is the authoritative and updated text; this record is the version of 2026-12-03.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-10-23",
+    "version": "2026-12-03",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "inboxing",
+      "playbook",
+      "WI-PLAYBOOK-2026-001"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/inboxing-playbook",
+        "relation": "isIdenticalTo",
+        "resource_type": "publication-report"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765666",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765669",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765662",
+        "relation": "references",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}

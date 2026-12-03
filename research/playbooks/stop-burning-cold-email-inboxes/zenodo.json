@@ -1,0 +1,65 @@
+{
+  "id": "WI-PLAYBOOK-2026-004",
+  "metadata": {
+    "title": "How We Keep Domains & Inboxes Alive for a Full Year (WI-PLAYBOOK-2026-004)",
+    "upload_type": "publication",
+    "publication_type": "report",
+    "description": "<p>Stop burning inboxes every few weeks: the recovery protocol, warm rotation, copy and list rotation and routing behind 300 inboxes run for 12 months without deleting a domain.</p><p>Playbook ID: WI-PLAYBOOK-2026-004. An operator guide from WarmInboxes, written from running cold email sending fleets. The page, https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes, is the authoritative and updated text; this record is the version of 2026-11-12.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-11-11",
+    "version": "2026-11-12",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "deliverability",
+      "playbook",
+      "WI-PLAYBOOK-2026-004"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes",
+        "relation": "isIdenticalTo",
+        "resource_type": "publication-report"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765666",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765674",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765671",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765669",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765662",
+        "relation": "references",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}

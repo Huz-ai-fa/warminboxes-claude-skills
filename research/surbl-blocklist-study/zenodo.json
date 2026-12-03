@@ -1,0 +1,33 @@
+{
+  "id": "WI-RESEARCH-2026-001",
+  "metadata": {
+    "title": "Does a SURBL listing actually hurt cold email? We tested 2,817 sending domains (WI-RESEARCH-2026-001)",
+    "upload_type": "dataset",
+    "description": "<p>A DNS sweep of every live sending domain, not a sample. 43.3% were listed, and reply rate barely moved: 1.14% to 1.16%. Includes the three mechanisms we diagnosed SURBL grouping domains on (shared keyword, redirects to one master, shared nameserver zones) and the fix for each.</p><p>Study ID: WI-RESEARCH-2026-001. Fieldwork: 30 days to 29 July 2026. The study page, https://warminboxes.com/research/surbl-blocklist-study, is the authoritative text; methodology.md is cut from it, including what the study does not show.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-10-07",
+    "version": "2026-10-07",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "blocklists",
+      "WI-RESEARCH-2026-001"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/research/surbl-blocklist-study",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report"
+      }
+    ]
+  }
+}

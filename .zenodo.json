@@ -1,0 +1,81 @@
+{
+  "title": "WarmInboxes research, playbooks and operator notes",
+  "upload_type": "dataset",
+  "description": "<p>Every citable work WarmInboxes publishes on cold email deliverability: 5 studies with their data, 4 playbooks and 90 operator notes, each in its own folder under research/ with a README, CITATION.cff and licence, alongside the WarmInboxes agent skills. Each work also has its own Zenodo record and DOI, listed in research/README.md; cite that DOI for a single work and this record for the collection.</p>",
+  "creators": [
+    {
+      "name": "Majeed, Huzayfa",
+      "affiliation": "WarmInboxes"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "publication_date": "2026-12-01",
+  "version": "2026-12-01",
+  "language": "eng",
+  "keywords": [
+    "cold email",
+    "email deliverability",
+    "research",
+    "playbooks",
+    "operator notes"
+  ],
+  "related_identifiers": [
+    {
+      "scheme": "url",
+      "identifier": "https://warminboxes.com/research",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-other"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765650",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765652",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765656",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765658",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765660",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765662",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765666",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765669",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765671",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765674",
+      "relation": "hasPart"
+    }
+  ]
+}

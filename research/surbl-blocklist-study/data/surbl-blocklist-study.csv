@@ -1,0 +1,7 @@
+estate,owned,domains,listed,listed_pct,sends,bounces,bounce_share_pct
+"Azure, estate A",true,524,50,9.542,1118182,162,0.0145
+"Azure, estate B",true,499,82,16.4329,912540,171,0.0187
+"Google, estate A",true,415,226,54.4578,53829,5,0.0093
+"Google, estate B",true,99,55,55.5556,29862,16,0.0536
+"Google, bought-in reseller stock",false,1082,612,56.5619,493428,377,0.0764
+Third-party SMTP,false,198,195,98.4848,268218,0,0

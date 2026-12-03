@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "A study of TLDs for cold email, ranked by how often they recur on abuse lists"
+abstract: "52 top-level domains rated by how many of 8 public abuse sources name them, with registration and renewal prices at two registrars, set beside what our own sending measured by TLD."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-RESEARCH-2026-005"
+    description: "WarmInboxes study ID"
+  - type: url
+    value: "https://warminboxes.com/blog/tld-reputation-cold-email"
+    description: "Study page"
+  - type: doi
+    value: "10.5281/zenodo.24765674"
+doi: "10.5281/zenodo.24765674"
+url: "https://warminboxes.com/blog/tld-reputation-cold-email"
+license: CC-BY-4.0
+date-released: "2026-11-04"
+keywords:
+  - cold email
+  - email deliverability
+  - "domains"

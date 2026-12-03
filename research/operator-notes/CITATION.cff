@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "WarmInboxes Operator Notes: Rules for Running Cold Email Infrastructure"
+abstract: "90 operator rules from running cold email sending fleets: when to rest or replace a domain, how to read bounces and placement, what to change before blaming the infrastructure. Each note states what kind of evidence it rests on (a WarmInboxes study, an operating rule, a provider requirement, an observation or a hypothesis), how confident it is, and the wrong moves to avoid. They are the notes the WarmInboxes Free MCP serves to AI agents."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-NOTES-2026"
+    description: "WarmInboxes operator notes ID"
+  - type: url
+    value: "https://warminboxes.com/blog/cold-email-deliverability-questions"
+    description: "Page"
+  - type: doi
+    value: "10.5281/zenodo.24765650"
+doi: "10.5281/zenodo.24765650"
+url: "https://warminboxes.com/blog/cold-email-deliverability-questions"
+license: CC-BY-4.0
+date-released: "2026-12-01"
+keywords:
+  - "cold email"
+  - "email deliverability"
+  - "operator notes"
+  - "knowledge base"

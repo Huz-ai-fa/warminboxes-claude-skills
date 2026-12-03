@@ -1,0 +1,3 @@
+window,from,to,tenants,sent,delivered,bounced,bounce_rate_pct,code_5_7_708,median_tenant_bounce_pct,tenants_over_40_pct,tenants_under_2_pct,median_sends_per_tenant_day
+Oct 27–30,2026-10-27,2026-10-30,59,55191,28096,27067,49.0424,26750,52,42,0,220
+Nov 1–2,2026-11-01,2026-11-02,135,170290,167672,1595,0.9366,966,0.3,1,132,600

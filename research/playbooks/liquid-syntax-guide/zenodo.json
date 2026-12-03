@@ -1,0 +1,35 @@
+{
+  "id": "WI-PLAYBOOK-2026-002",
+  "metadata": {
+    "title": "The Ultimate Liquid Syntax Guide: Hidden Ways To Personalize Cold Emails Using Your Sequencer (WI-PLAYBOOK-2026-002)",
+    "upload_type": "publication",
+    "publication_type": "report",
+    "description": "<p>How to make cold emails feel timely, human, and relevant at scale with Liquid syntax, smarter conditional logic, and better sending context.</p><p>Playbook ID: WI-PLAYBOOK-2026-002. An operator guide from WarmInboxes, written from running cold email sending fleets. The page, https://warminboxes.com/playbooks/liquid-syntax-guide, is the authoritative and updated text; this record is the version of 2026-12-03.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-10-23",
+    "version": "2026-12-03",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "personalization",
+      "playbook",
+      "WI-PLAYBOOK-2026-002"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/playbooks/liquid-syntax-guide",
+        "relation": "isIdenticalTo",
+        "resource_type": "publication-report"
+      }
+    ]
+  }
+}

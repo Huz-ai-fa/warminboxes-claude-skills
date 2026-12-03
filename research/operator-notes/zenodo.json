@@ -1,0 +1,65 @@
+{
+  "id": "WI-NOTES-2026",
+  "metadata": {
+    "title": "WarmInboxes Operator Notes: Rules for Running Cold Email Infrastructure",
+    "upload_type": "publication",
+    "publication_type": "report",
+    "description": "<p>90 operator rules from running cold email sending fleets: when to rest or replace a domain, how to read bounces and placement, what to change before blaming the infrastructure. Each note states what kind of evidence it rests on (a WarmInboxes study, an operating rule, a provider requirement, an observation or a hypothesis), how confident it is, and the wrong moves to avoid. They are the notes the WarmInboxes Free MCP serves to AI agents.</p><p>The live notes are served by the WarmInboxes Free MCP (find_resources, read_resource) and rendered at https://warminboxes.com/blog/cold-email-deliverability-questions; this record is the set as of 2026-12-01.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-12-01",
+    "version": "2026-12-01",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "operator notes",
+      "knowledge base",
+      "WI-NOTES-2026"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/blog/cold-email-deliverability-questions",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-other"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765666",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765674",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765671",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765669",
+        "relation": "references",
+        "resource_type": "dataset"
+      },
+      {
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765662",
+        "relation": "references",
+        "resource_type": "dataset"
+      }
+    ]
+  }
+}
