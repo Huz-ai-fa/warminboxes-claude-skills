@@ -87,15 +87,21 @@ replace, short sequences), each tagged with its evidence and confidence.
 
 **Research:** five published studies with stable IDs, data files and
 citations. https://warminboxes.com/research. Every study, playbook and the
-operator notes is also in [`research/`](research/README.md), ready to cite.
+operator notes is also in [`research/`](research/README.md), and each has its
+own DOI on Zenodo:
 
-| ID | Study |
-|---|---|
-| WI-RESEARCH-2026-001 | [Does a SURBL listing hurt cold email? 2,817 sending domains](https://warminboxes.com/research/surbl-blocklist-study) |
-| WI-RESEARCH-2026-002 | [Every inbox placement test on prewarmed inboxes](https://warminboxes.com/research/inbox-placement-log) |
-| WI-RESEARCH-2026-003 | [Google reputation refusals by top-level domain](https://warminboxes.com/research/google-sender-reputation) |
-| WI-RESEARCH-2026-004 | [Microsoft's Azure tenant crackdown and the 5.7.237 bounce](https://warminboxes.com/research/microsoft-azure-tenant-crackdown) |
-| WI-RESEARCH-2026-005 | [Top-level domains ranked by abuse-list recurrence](https://warminboxes.com/blog/tld-reputation-cold-email) |
+| ID | Work | DOI |
+|---|---|---|
+| WI-RESEARCH-2026-001 | [Does a SURBL listing hurt cold email? 2,817 sending domains](https://warminboxes.com/research/surbl-blocklist-study) | [10.5281/zenodo.24765662](https://doi.org/10.5281/zenodo.24765662) |
+| WI-RESEARCH-2026-002 | [Every inbox placement test on prewarmed inboxes](https://warminboxes.com/research/inbox-placement-log) | [10.5281/zenodo.24765666](https://doi.org/10.5281/zenodo.24765666) |
+| WI-RESEARCH-2026-003 | [Google reputation refusals by top-level domain](https://warminboxes.com/research/google-sender-reputation) | [10.5281/zenodo.24765669](https://doi.org/10.5281/zenodo.24765669) |
+| WI-RESEARCH-2026-004 | [Microsoft's Azure tenant crackdown and the 5.7.237 bounce](https://warminboxes.com/research/microsoft-azure-tenant-crackdown) | [10.5281/zenodo.24765671](https://doi.org/10.5281/zenodo.24765671) |
+| WI-RESEARCH-2026-005 | [Top-level domains ranked by abuse-list recurrence](https://warminboxes.com/blog/tld-reputation-cold-email) | [10.5281/zenodo.24765674](https://doi.org/10.5281/zenodo.24765674) |
+| WI-PLAYBOOK-2026-001 | [The 2026 Inboxing Playbook](https://warminboxes.com/inboxing-playbook) | [10.5281/zenodo.24765652](https://doi.org/10.5281/zenodo.24765652) |
+| WI-PLAYBOOK-2026-002 | [The Liquid Syntax Guide](https://warminboxes.com/playbooks/liquid-syntax-guide) | [10.5281/zenodo.24765656](https://doi.org/10.5281/zenodo.24765656) |
+| WI-PLAYBOOK-2026-003 | [List verification, ESP and role segmentation](https://warminboxes.com/playbooks/spam-plague-segmentation-playbook) | [10.5281/zenodo.24765658](https://doi.org/10.5281/zenodo.24765658) |
+| WI-PLAYBOOK-2026-004 | [Keeping domains and inboxes alive for a full year](https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes) | [10.5281/zenodo.24765660](https://doi.org/10.5281/zenodo.24765660) |
+| WI-NOTES-2026 | [Operator notes, the full set](https://warminboxes.com/blog/cold-email-deliverability-questions) | [10.5281/zenodo.24765650](https://doi.org/10.5281/zenodo.24765650) |
 
 **Recipes:** fixed fleet scenarios with every figure shown, checked against
 the planner engine at every build. https://warminboxes.com/recipes

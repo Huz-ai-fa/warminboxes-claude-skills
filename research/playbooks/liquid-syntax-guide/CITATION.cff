@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/playbooks/liquid-syntax-guide"
     description: "Page"
+  - type: doi
+    value: "10.5281/zenodo.24765656"
+doi: "10.5281/zenodo.24765656"
 url: "https://warminboxes.com/playbooks/liquid-syntax-guide"
 license: CC-BY-4.0
 date-released: "2026-10-23"

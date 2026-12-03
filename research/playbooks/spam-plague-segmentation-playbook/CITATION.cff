@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/playbooks/spam-plague-segmentation-playbook"
     description: "Page"
+  - type: doi
+    value: "10.5281/zenodo.24765658"
+doi: "10.5281/zenodo.24765658"
 url: "https://warminboxes.com/playbooks/spam-plague-segmentation-playbook"
 license: CC-BY-4.0
 date-released: "2026-10-23"

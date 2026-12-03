@@ -1,7 +1,7 @@
 # Does a SURBL listing actually hurt cold email? We tested 2,817 sending domains
 
 **Study ID:** WI-RESEARCH-2026-001
-**DOI:** Not yet deposited. Cite the study ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765662
 **Published:** 2026-10-07
 **Fieldwork:** 30 days to 29 July 2026
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@ A DNS sweep of every live sending domain, not a sample. 43.3% were listed, and r
 
 ## Cite as
 
-WarmInboxes (2026). Does a SURBL listing actually hurt cold email? We tested 2,817 sending domains. WI-RESEARCH-2026-001. https://warminboxes.com/research/surbl-blocklist-study
+WarmInboxes (2026). Does a SURBL listing actually hurt cold email? We tested 2,817 sending domains. WI-RESEARCH-2026-001. https://doi.org/10.5281/zenodo.24765662. https://warminboxes.com/research/surbl-blocklist-study
 
 ## What the data holds
 

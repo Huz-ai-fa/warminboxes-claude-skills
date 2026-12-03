@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/research/inbox-placement-log"
     description: "Study page"
+  - type: doi
+    value: "10.5281/zenodo.24765666"
+doi: "10.5281/zenodo.24765666"
 url: "https://warminboxes.com/research/inbox-placement-log"
 license: CC-BY-4.0
 date-released: "2026-10-08"

@@ -1,7 +1,7 @@
 # WarmInboxes Operator Notes: Rules for Running Cold Email Infrastructure
 
 **ID:** WI-NOTES-2026
-**DOI:** Not yet deposited. Cite the ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765650
 **This version:** 2026-12-01
 **Notes:** 90
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@
 
 ## Cite as
 
-Huzayfa Majeed (2026). WarmInboxes Operator Notes: Rules for Running Cold Email Infrastructure. WarmInboxes. WI-NOTES-2026. https://warminboxes.com/blog/cold-email-deliverability-questions
+Huzayfa Majeed (2026). WarmInboxes Operator Notes: Rules for Running Cold Email Infrastructure. WarmInboxes. WI-NOTES-2026. https://doi.org/10.5281/zenodo.24765650
 
 Cite one note as: Huzayfa Majeed (2026). <note title>. WarmInboxes Operator Notes, WI-NOTES-2026, note:<id>.
 

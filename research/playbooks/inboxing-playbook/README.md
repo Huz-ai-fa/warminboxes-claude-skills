@@ -1,7 +1,7 @@
 # The 2026 Inboxing Playbook
 
 **Playbook ID:** WI-PLAYBOOK-2026-001
-**DOI:** Not yet deposited. Cite the ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765652
 **Published:** 2026-10-23
 **This version:** 2026-12-03
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@ A clean operator guide for building cold email infrastructure that survives long
 
 ## Cite as
 
-Huzayfa Majeed (2026). The 2026 Inboxing Playbook. WarmInboxes. WI-PLAYBOOK-2026-001. https://warminboxes.com/inboxing-playbook
+Huzayfa Majeed (2026). The 2026 Inboxing Playbook. WarmInboxes. WI-PLAYBOOK-2026-001. https://doi.org/10.5281/zenodo.24765652
 
 ## Files
 

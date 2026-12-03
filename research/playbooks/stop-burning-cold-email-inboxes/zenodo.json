@@ -31,32 +31,32 @@
         "resource_type": "publication-report"
       },
       {
-        "scheme": "url",
-        "identifier": "https://warminboxes.com/research/inbox-placement-log",
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765666",
         "relation": "references",
         "resource_type": "dataset"
       },
       {
-        "scheme": "url",
-        "identifier": "https://warminboxes.com/blog/tld-reputation-cold-email",
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765674",
         "relation": "references",
         "resource_type": "dataset"
       },
       {
-        "scheme": "url",
-        "identifier": "https://warminboxes.com/research/microsoft-azure-tenant-crackdown",
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765671",
         "relation": "references",
         "resource_type": "dataset"
       },
       {
-        "scheme": "url",
-        "identifier": "https://warminboxes.com/research/google-sender-reputation",
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765669",
         "relation": "references",
         "resource_type": "dataset"
       },
       {
-        "scheme": "url",
-        "identifier": "https://warminboxes.com/research/surbl-blocklist-study",
+        "scheme": "doi",
+        "identifier": "10.5281/zenodo.24765662",
         "relation": "references",
         "resource_type": "dataset"
       }

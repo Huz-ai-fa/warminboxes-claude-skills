@@ -1,7 +1,7 @@
 # The Ultimate Liquid Syntax Guide: Hidden Ways To Personalize Cold Emails Using Your Sequencer
 
 **Playbook ID:** WI-PLAYBOOK-2026-002
-**DOI:** Not yet deposited. Cite the ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765656
 **Published:** 2026-10-23
 **This version:** 2026-12-03
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@ How to make cold emails feel timely, human, and relevant at scale with Liquid sy
 
 ## Cite as
 
-Huzayfa Majeed (2026). The Ultimate Liquid Syntax Guide: Hidden Ways To Personalize Cold Emails Using Your Sequencer. WarmInboxes. WI-PLAYBOOK-2026-002. https://warminboxes.com/playbooks/liquid-syntax-guide
+Huzayfa Majeed (2026). The Ultimate Liquid Syntax Guide: Hidden Ways To Personalize Cold Emails Using Your Sequencer. WarmInboxes. WI-PLAYBOOK-2026-002. https://doi.org/10.5281/zenodo.24765656
 
 ## Files
 

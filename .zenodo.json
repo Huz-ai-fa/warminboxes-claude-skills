@@ -26,6 +26,56 @@
       "identifier": "https://warminboxes.com/research",
       "relation": "isSupplementTo",
       "resource_type": "publication-other"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765650",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765652",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765656",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765658",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765660",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765662",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765666",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765669",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765671",
+      "relation": "hasPart"
+    },
+    {
+      "scheme": "doi",
+      "identifier": "10.5281/zenodo.24765674",
+      "relation": "hasPart"
     }
   ]
 }

@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/inboxing-playbook"
     description: "Page"
+  - type: doi
+    value: "10.5281/zenodo.24765652"
+doi: "10.5281/zenodo.24765652"
 url: "https://warminboxes.com/inboxing-playbook"
 license: CC-BY-4.0
 date-released: "2026-10-23"

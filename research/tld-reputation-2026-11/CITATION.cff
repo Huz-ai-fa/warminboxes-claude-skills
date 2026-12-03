@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/blog/tld-reputation-cold-email"
     description: "Study page"
+  - type: doi
+    value: "10.5281/zenodo.24765674"
+doi: "10.5281/zenodo.24765674"
 url: "https://warminboxes.com/blog/tld-reputation-cold-email"
 license: CC-BY-4.0
 date-released: "2026-11-04"

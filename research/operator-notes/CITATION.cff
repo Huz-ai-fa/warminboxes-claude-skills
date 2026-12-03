@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/blog/cold-email-deliverability-questions"
     description: "Page"
+  - type: doi
+    value: "10.5281/zenodo.24765650"
+doi: "10.5281/zenodo.24765650"
 url: "https://warminboxes.com/blog/cold-email-deliverability-questions"
 license: CC-BY-4.0
 date-released: "2026-12-01"

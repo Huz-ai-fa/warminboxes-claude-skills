@@ -1,7 +1,7 @@
 # A study of TLDs for cold email, ranked by how often they recur on abuse lists
 
 **Study ID:** WI-RESEARCH-2026-005
-**DOI:** Not yet deposited. Cite the study ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765674
 **Published:** 2026-11-04
 **Fieldwork:** November 2026
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@
 
 ## Cite as
 
-WarmInboxes (2026). A study of TLDs for cold email, ranked by how often they recur on abuse lists. WI-RESEARCH-2026-005. https://warminboxes.com/blog/tld-reputation-cold-email
+WarmInboxes (2026). A study of TLDs for cold email, ranked by how often they recur on abuse lists. WI-RESEARCH-2026-005. https://doi.org/10.5281/zenodo.24765674. https://warminboxes.com/blog/tld-reputation-cold-email
 
 ## What the data holds
 

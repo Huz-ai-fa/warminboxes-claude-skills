@@ -1,7 +1,7 @@
 # A study of top-level domains by sends
 
 **Study ID:** WI-RESEARCH-2026-003
-**DOI:** Not yet deposited. Cite the study ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765669
 **Published:** 2026-10-10
 **Fieldwork:** 30 days to 8 October 2026
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@
 
 ## Cite as
 
-WarmInboxes (2026). A study of top-level domains by sends. WI-RESEARCH-2026-003. https://warminboxes.com/research/google-sender-reputation
+WarmInboxes (2026). A study of top-level domains by sends. WI-RESEARCH-2026-003. https://doi.org/10.5281/zenodo.24765669. https://warminboxes.com/research/google-sender-reputation
 
 ## What the data holds
 

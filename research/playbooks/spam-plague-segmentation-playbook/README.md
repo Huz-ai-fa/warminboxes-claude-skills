@@ -1,7 +1,7 @@
 # How to Avoid the SPAM Plague in 2026: The Complete List Verification, ESP, ESG & Role Segmentation Playbook
 
 **Playbook ID:** WI-PLAYBOOK-2026-003
-**DOI:** Not yet deposited. Cite the ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765658
 **Published:** 2026-10-23
 **This version:** 2026-12-03
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@ A field-tested cold email segmentation system for cleaner lists, better inbox ro
 
 ## Cite as
 
-Huzayfa Majeed (2026). How to Avoid the SPAM Plague in 2026: The Complete List Verification, ESP, ESG & Role Segmentation Playbook. WarmInboxes. WI-PLAYBOOK-2026-003. https://warminboxes.com/playbooks/spam-plague-segmentation-playbook
+Huzayfa Majeed (2026). How to Avoid the SPAM Plague in 2026: The Complete List Verification, ESP, ESG & Role Segmentation Playbook. WarmInboxes. WI-PLAYBOOK-2026-003. https://doi.org/10.5281/zenodo.24765658
 
 ## Files
 

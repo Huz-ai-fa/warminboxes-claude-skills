@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/research/microsoft-azure-tenant-crackdown"
     description: "Study page"
+  - type: doi
+    value: "10.5281/zenodo.24765671"
+doi: "10.5281/zenodo.24765671"
 url: "https://warminboxes.com/research/microsoft-azure-tenant-crackdown"
 license: CC-BY-4.0
 date-released: "2026-11-06"

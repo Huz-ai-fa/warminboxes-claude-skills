@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes"
     description: "Page"
+  - type: doi
+    value: "10.5281/zenodo.24765660"
+doi: "10.5281/zenodo.24765660"
 url: "https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes"
 license: CC-BY-4.0
 date-released: "2026-11-11"

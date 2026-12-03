@@ -1,7 +1,7 @@
 # Microsoft’s Azure tenant crackdown and the 550 5.7.237 bounce: what three fleets showed
 
 **Study ID:** WI-RESEARCH-2026-004
-**DOI:** Not yet deposited. Cite the study ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765671
 **Published:** 2026-11-06
 **Fieldwork:** 20 October to 8 November 2026
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@ From 29 October 2026, senders across sequencers began seeing a new Microsoft bou
 
 ## Cite as
 
-WarmInboxes (2026). Microsoft’s Azure tenant crackdown and the 550 5.7.237 bounce: what three fleets showed. WI-RESEARCH-2026-004. https://warminboxes.com/research/microsoft-azure-tenant-crackdown
+WarmInboxes (2026). Microsoft’s Azure tenant crackdown and the 550 5.7.237 bounce: what three fleets showed. WI-RESEARCH-2026-004. https://doi.org/10.5281/zenodo.24765671. https://warminboxes.com/research/microsoft-azure-tenant-crackdown
 
 ## What the data holds
 

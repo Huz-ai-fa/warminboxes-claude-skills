@@ -1,7 +1,7 @@
 # Every placement test we ran on prewarmed inboxes
 
 **Study ID:** WI-RESEARCH-2026-002
-**DOI:** Not yet deposited. Cite the study ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765666
 **Published:** 2026-10-08
 **Fieldwork:** March to October 2026, ongoing
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@ Every new batch of prewarmed inboxes is seed-tested before it ships, and only st
 
 ## Cite as
 
-WarmInboxes (2026). Every placement test we ran on prewarmed inboxes. WI-RESEARCH-2026-002. https://warminboxes.com/research/inbox-placement-log
+WarmInboxes (2026). Every placement test we ran on prewarmed inboxes. WI-RESEARCH-2026-002. https://doi.org/10.5281/zenodo.24765666. https://warminboxes.com/research/inbox-placement-log
 
 ## What the data holds
 

@@ -1,7 +1,7 @@
 # How We Keep Domains & Inboxes Alive for a Full Year
 
 **Playbook ID:** WI-PLAYBOOK-2026-004
-**DOI:** Not yet deposited. Cite the ID and the page.
+**DOI:** https://doi.org/10.5281/zenodo.24765660
 **Published:** 2026-11-11
 **This version:** 2026-11-12
 **Licence:** CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
@@ -11,7 +11,7 @@ Stop burning inboxes every few weeks: the recovery protocol, warm rotation, copy
 
 ## Cite as
 
-Huzayfa Majeed (2026). How We Keep Domains & Inboxes Alive for a Full Year. WarmInboxes. WI-PLAYBOOK-2026-004. https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes
+Huzayfa Majeed (2026). How We Keep Domains & Inboxes Alive for a Full Year. WarmInboxes. WI-PLAYBOOK-2026-004. https://doi.org/10.5281/zenodo.24765660
 
 ## Files
 

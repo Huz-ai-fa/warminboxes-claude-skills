@@ -16,6 +16,9 @@ identifiers:
   - type: url
     value: "https://warminboxes.com/research/google-sender-reputation"
     description: "Study page"
+  - type: doi
+    value: "10.5281/zenodo.24765669"
+doi: "10.5281/zenodo.24765669"
 url: "https://warminboxes.com/research/google-sender-reputation"
 license: CC-BY-4.0
 date-released: "2026-10-10"
