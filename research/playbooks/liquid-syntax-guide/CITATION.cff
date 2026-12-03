@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "The Ultimate Liquid Syntax Guide: Hidden Ways To Personalize Cold Emails Using Your Sequencer"
+abstract: "How to make cold emails feel timely, human, and relevant at scale with Liquid syntax, smarter conditional logic, and better sending context."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-PLAYBOOK-2026-002"
+    description: "WarmInboxes playbook ID"
+  - type: url
+    value: "https://warminboxes.com/playbooks/liquid-syntax-guide"
+    description: "Page"
+url: "https://warminboxes.com/playbooks/liquid-syntax-guide"
+license: CC-BY-4.0
+date-released: "2026-10-23"
+keywords:
+  - "cold email"
+  - "email deliverability"
+  - "personalization"
+  - "playbook"

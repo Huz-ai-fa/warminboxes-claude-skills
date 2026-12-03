@@ -1,0 +1,33 @@
+{
+  "id": "WI-RESEARCH-2026-003",
+  "metadata": {
+    "title": "A study of top-level domains by sends (WI-RESEARCH-2026-003)",
+    "upload_type": "dataset",
+    "description": "<p>3,415,449 sends split across five TLDs and scored against Google’s permanent domain-reputation verdict. .link drew it 16 times more often than .com, and .org twice as often, and the gap holds inside a single client, where the copy and the list are the same. The TLD you buy predicts this better than anything else we measured, and unlike a blocklist listing it costs replies.</p><p>Study ID: WI-RESEARCH-2026-003. Fieldwork: 30 days to 8 October 2026. The study page, https://warminboxes.com/research/google-sender-reputation, is the authoritative text; methodology.md is cut from it, including what the study does not show.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-10-10",
+    "version": "2026-10-10",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "domains",
+      "WI-RESEARCH-2026-003"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/research/google-sender-reputation",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report"
+      }
+    ]
+  }
+}

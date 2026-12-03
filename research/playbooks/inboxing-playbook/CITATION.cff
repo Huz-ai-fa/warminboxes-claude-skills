@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "The 2026 Inboxing Playbook"
+abstract: "A clean operator guide for building cold email infrastructure that survives longer, routes smarter, and keeps campaigns out of spam."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-PLAYBOOK-2026-001"
+    description: "WarmInboxes playbook ID"
+  - type: url
+    value: "https://warminboxes.com/inboxing-playbook"
+    description: "Page"
+url: "https://warminboxes.com/inboxing-playbook"
+license: CC-BY-4.0
+date-released: "2026-10-23"
+keywords:
+  - "cold email"
+  - "email deliverability"
+  - "inboxing"
+  - "playbook"

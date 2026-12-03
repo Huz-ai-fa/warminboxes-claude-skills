@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "Cite a single study, playbook or the operator notes by its own DOI, listed in research/README.md. Cite this repository for the collection."
+type: dataset
+title: "WarmInboxes research, playbooks and operator notes"
+abstract: "Every citable work WarmInboxes publishes on cold email deliverability: studies with their data, playbooks and operator notes, each in its own folder under research/, alongside the WarmInboxes agent skills."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+url: "https://warminboxes.com/research"
+repository-code: "https://github.com/Huz-ai-fa/warminboxes-claude-skills"
+license: CC-BY-4.0
+keywords:
+  - cold email
+  - email deliverability
+  - research

@@ -1,0 +1,33 @@
+{
+  "id": "WI-RESEARCH-2026-002",
+  "metadata": {
+    "title": "Every placement test we ran on prewarmed inboxes (WI-RESEARCH-2026-002)",
+    "upload_type": "dataset",
+    "description": "<p>Every new batch of prewarmed inboxes is seed-tested before it ships, and only stock clearing 95% is deployed. 8 tests, 469,331 messages scored, published whole: a live read on how hard inboxing got through 2026. Every results screen is on the page.</p><p>Study ID: WI-RESEARCH-2026-002. Fieldwork: March to October 2026, ongoing. The study page, https://warminboxes.com/research/inbox-placement-log, is the authoritative text; methodology.md is cut from it, including what the study does not show.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-10-08",
+    "version": "2026-10-08",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "placement",
+      "WI-RESEARCH-2026-002"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/research/inbox-placement-log",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report"
+      }
+    ]
+  }
+}

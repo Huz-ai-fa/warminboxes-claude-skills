@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "How to Avoid the SPAM Plague in 2026: The Complete List Verification, ESP, ESG & Role Segmentation Playbook"
+abstract: "A field-tested cold email segmentation system for cleaner lists, better inbox routing, sharper persona-based copy, and higher reply rates before you ever launch."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-PLAYBOOK-2026-003"
+    description: "WarmInboxes playbook ID"
+  - type: url
+    value: "https://warminboxes.com/playbooks/spam-plague-segmentation-playbook"
+    description: "Page"
+url: "https://warminboxes.com/playbooks/spam-plague-segmentation-playbook"
+license: CC-BY-4.0
+date-released: "2026-10-23"
+keywords:
+  - "cold email"
+  - "email deliverability"
+  - "deliverability"
+  - "playbook"

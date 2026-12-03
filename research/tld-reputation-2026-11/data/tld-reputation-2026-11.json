@@ -1,0 +1,1260 @@
+{
+  "name": "Safe vs Unsafe TLD Report, November 2026",
+  "article": "https://warminboxes.com/blog/tld-reputation-cold-email",
+  "pdf": "https://warminboxes.com/research/tld-reputation-2026-11.pdf",
+  "produced": "2026-11-04",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "WarmInboxes.com",
+  "notes": [
+    "flags = how many of the listed abuse sources name the TLD. It describes abuse concentrated in the TLD, not the reputation of any one domain in it.",
+    "tier: safe = no source names it, caution = one source, high-risk = two or more.",
+    ".us does not allow WHOIS privacy (registry nexus rules; public WHOIS), and requires a US person, entity or bona fide US presence.",
+    "Namecheap first-year prices are standard (non-promotional) prices.",
+    "Prices are list prices in US dollars as the report recorded them in November 2026, and registrars change them often."
+  ],
+  "sources": [
+    {
+      "key": "Spamhaus",
+      "name": "Spamhaus",
+      "what": "Its ranking of the most abused top-level domains"
+    },
+    {
+      "key": "APWG",
+      "name": "APWG",
+      "what": "The Anti-Phishing Working Group’s phishing activity reporting"
+    },
+    {
+      "key": "Interisle/CIC",
+      "name": "Interisle / CIC",
+      "what": "Interisle Consulting’s phishing and malware landscape studies, published through the Cybercrime Information Center"
+    },
+    {
+      "key": "CIC-2026Q",
+      "name": "CIC 2026 quarterly",
+      "what": "The Cybercrime Information Center’s 2026 quarterly TLD abuse data"
+    },
+    {
+      "key": "Cloudflare",
+      "name": "Cloudflare",
+      "what": "Cloudflare’s data on the TLDs behind malicious and spam email"
+    },
+    {
+      "key": "PaloAlto",
+      "name": "Palo Alto Networks",
+      "what": "Palo Alto Networks’ threat research on abused TLDs"
+    },
+    {
+      "key": "Kaspersky",
+      "name": "Kaspersky",
+      "what": "Kaspersky’s spam and phishing reporting"
+    },
+    {
+      "key": "NetBeacon",
+      "name": "NetBeacon",
+      "what": "The NetBeacon Institute’s DNS abuse measurement"
+    }
+  ],
+  "rated": [
+    {
+      "tld": ".store",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 1.18,
+      "namecheap_renewal_usd": 44.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 45.86
+    },
+    {
+      "tld": ".website",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 1.18,
+      "namecheap_renewal_usd": 24.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 25.86
+    },
+    {
+      "tld": ".cloud",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 33.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 34.37
+    },
+    {
+      "tld": ".host",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 50.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 51.87
+    },
+    {
+      "tld": ".press",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 46.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 47.87
+    },
+    {
+      "tld": ".pw",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 23.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.37
+    },
+    {
+      "tld": ".work",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 18.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 21.36
+    },
+    {
+      "tld": ".us",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": 5.18,
+      "namecheap_renewal_usd": 8.98,
+      "namesilo_first_year_usd": 5.49,
+      "namesilo_renewal_usd": 7.99,
+      "namecheap_two_year_usd": 14.16,
+      "price_note": "NameSilo first year is a promotion to 31 December 2026"
+    },
+    {
+      "tld": ".co.im",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".com.im",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".net.im",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".org.im",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".de",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".nl",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".co.in",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".co.uk",
+      "flags": 0,
+      "tier": "safe",
+      "sources": [],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".link",
+      "flags": 1,
+      "tier": "caution",
+      "sources": [
+        "PaloAlto"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 12.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 13.37
+    },
+    {
+      "tld": ".uno",
+      "flags": 1,
+      "tier": "caution",
+      "sources": [
+        "Cloudflare"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 32.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 33.37
+    },
+    {
+      "tld": ".im",
+      "flags": 1,
+      "tier": "caution",
+      "sources": [
+        "NetBeacon"
+      ],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".cfd",
+      "flags": 7,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Cloudflare",
+        "Interisle/CIC",
+        "Kaspersky",
+        "NetBeacon",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.59,
+      "namecheap_renewal_usd": 27.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 28.77
+    },
+    {
+      "tld": ".top",
+      "flags": 7,
+      "tier": "high-risk",
+      "sources": [
+        "APWG",
+        "CIC-2026Q",
+        "Cloudflare",
+        "Interisle/CIC",
+        "Kaspersky",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 5.78,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 6.97
+    },
+    {
+      "tld": ".cyou",
+      "flags": 6,
+      "tier": "high-risk",
+      "sources": [
+        "APWG",
+        "CIC-2026Q",
+        "Cloudflare",
+        "Interisle/CIC",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 26.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 27.37
+    },
+    {
+      "tld": ".bond",
+      "flags": 5,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "Kaspersky",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 2.2,
+      "namecheap_renewal_usd": 26.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 28.38
+    },
+    {
+      "tld": ".help",
+      "flags": 5,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "NetBeacon",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 44.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 45.37
+    },
+    {
+      "tld": ".icu",
+      "flags": 5,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "NetBeacon",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 27.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 28.37
+    },
+    {
+      "tld": ".pro",
+      "flags": 5,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Cloudflare",
+        "Interisle/CIC",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 3.68,
+      "namecheap_renewal_usd": 34.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 37.86
+    },
+    {
+      "tld": ".sbs",
+      "flags": 5,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Cloudflare",
+        "Interisle/CIC",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.74,
+      "namecheap_renewal_usd": 26.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 27.92
+    },
+    {
+      "tld": ".cc",
+      "flags": 4,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "NetBeacon",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".online",
+      "flags": 4,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "Kaspersky",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.18,
+      "namecheap_renewal_usd": 35.88,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 37.06
+    },
+    {
+      "tld": ".shop",
+      "flags": 4,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.18,
+      "namecheap_renewal_usd": 49.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 50.36
+    },
+    {
+      "tld": ".xin",
+      "flags": 4,
+      "tier": "high-risk",
+      "sources": [
+        "APWG",
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".xyz",
+      "flags": 4,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "Kaspersky",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 2.2,
+      "namecheap_renewal_usd": 21.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 23.88
+    },
+    {
+      "tld": ".best",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "Cloudflare",
+        "Interisle/CIC",
+        "PaloAlto"
+      ],
+      "namecheap_first_year_usd": 2.48,
+      "namecheap_renewal_usd": 30.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 32.66
+    },
+    {
+      "tld": ".click",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "PaloAlto",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 18.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 19.37
+    },
+    {
+      "tld": ".cn",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "NetBeacon"
+      ],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".info",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 4.18,
+      "namecheap_renewal_usd": 36.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 40.36
+    },
+    {
+      "tld": ".lol",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "Cloudflare",
+        "Interisle/CIC",
+        "Kaspersky"
+      ],
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 41.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 43.18
+    },
+    {
+      "tld": ".mom",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 46.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 48.18
+    },
+    {
+      "tld": ".rest",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Cloudflare",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 42.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 44.18
+    },
+    {
+      "tld": ".site",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "Interisle/CIC",
+        "Kaspersky",
+        "PaloAlto"
+      ],
+      "namecheap_first_year_usd": 1.18,
+      "namecheap_renewal_usd": 30.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 31.36
+    },
+    {
+      "tld": ".vip",
+      "flags": 3,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".buzz",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "Interisle/CIC",
+        "Kaspersky"
+      ],
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 42.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 44.36
+    },
+    {
+      "tld": ".fyi",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC"
+      ],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".ink",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 44.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 47.36
+    },
+    {
+      "tld": ".life",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 55.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 58.36
+    },
+    {
+      "tld": ".monster",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "Cloudflare",
+        "Interisle/CIC"
+      ],
+      "namecheap_first_year_usd": 1.64,
+      "namecheap_renewal_usd": 17.78,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 19.42
+    },
+    {
+      "tld": ".one",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "PaloAlto"
+      ],
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 31.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 32.37
+    },
+    {
+      "tld": ".pics",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "CIC-2026Q",
+        "Interisle/CIC"
+      ],
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 41.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 43.18
+    },
+    {
+      "tld": ".qpon",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "NetBeacon",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": null
+    },
+    {
+      "tld": ".quest",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "Cloudflare",
+        "PaloAlto"
+      ],
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".space",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "Cloudflare",
+        "PaloAlto"
+      ],
+      "namecheap_first_year_usd": 1.18,
+      "namecheap_renewal_usd": 33.48,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 34.66
+    },
+    {
+      "tld": ".wiki",
+      "flags": 2,
+      "tier": "high-risk",
+      "sources": [
+        "Cloudflare",
+        "Spamhaus"
+      ],
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 44.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 47.36
+    }
+  ],
+  "priced_only": [
+    {
+      "tld": ".art",
+      "namecheap_first_year_usd": 4.18,
+      "namecheap_renewal_usd": 33.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 37.36
+    },
+    {
+      "tld": ".asia",
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 19.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 21.36
+    },
+    {
+      "tld": ".autos",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".baby",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 82.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 84.18
+    },
+    {
+      "tld": ".bar",
+      "namecheap_first_year_usd": 3,
+      "namecheap_renewal_usd": 82.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 85.18
+    },
+    {
+      "tld": ".beauty",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".beer",
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 44.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 46.36
+    },
+    {
+      "tld": ".biz",
+      "namecheap_first_year_usd": 8.48,
+      "namecheap_renewal_usd": 29.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 37.66
+    },
+    {
+      "tld": ".blog",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 33.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 36.36
+    },
+    {
+      "tld": ".boats",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".boutique",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 47.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 50.36
+    },
+    {
+      "tld": ".business",
+      "namecheap_first_year_usd": 3.88,
+      "namecheap_renewal_usd": 25.38,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 29.26
+    },
+    {
+      "tld": ".cam",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 23.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 26.36
+    },
+    {
+      "tld": ".casa",
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 18.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 20.36
+    },
+    {
+      "tld": ".christmas",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 50.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 52.18
+    },
+    {
+      "tld": ".codes",
+      "namecheap_first_year_usd": 4.18,
+      "namecheap_renewal_usd": 103.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 107.86
+    },
+    {
+      "tld": ".college",
+      "namecheap_first_year_usd": 5.2,
+      "namecheap_renewal_usd": 82.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 87.38
+    },
+    {
+      "tld": ".com",
+      "namecheap_first_year_usd": null,
+      "namecheap_renewal_usd": null,
+      "namesilo_first_year_usd": 19.99,
+      "namesilo_renewal_usd": 19.99,
+      "namecheap_two_year_usd": null,
+      "price_note": "NameSilo price from 1 November 2026"
+    },
+    {
+      "tld": ".coupons",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 67.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 70.36
+    },
+    {
+      "tld": ".courses",
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 51.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 53.36
+    },
+    {
+      "tld": ".cv",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 15.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 18.36
+    },
+    {
+      "tld": ".delivery",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 90.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 93.36
+    },
+    {
+      "tld": ".digital",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 56.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 59.36
+    },
+    {
+      "tld": ".fit",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 46.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 49.36
+    },
+    {
+      "tld": ".fitness",
+      "namecheap_first_year_usd": 3.68,
+      "namecheap_renewal_usd": 57.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 60.86
+    },
+    {
+      "tld": ".forum",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 50.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 52.18
+    },
+    {
+      "tld": ".fun",
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 33.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 34.37
+    },
+    {
+      "tld": ".garden",
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 44.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 46.36
+    },
+    {
+      "tld": ".gay",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 51.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 54.36
+    },
+    {
+      "tld": ".guru",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 61.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 64.86
+    },
+    {
+      "tld": ".hair",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".homes",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".lat",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 41.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 43.18
+    },
+    {
+      "tld": ".lifestyle",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 49.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 51.18
+    },
+    {
+      "tld": ".live",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 47.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 50.86
+    },
+    {
+      "tld": ".living",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 49.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 51.18
+    },
+    {
+      "tld": ".love",
+      "namecheap_first_year_usd": 1.19,
+      "namecheap_renewal_usd": 39.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 40.37
+    },
+    {
+      "tld": ".makeup",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".mobi",
+      "namecheap_first_year_usd": 4.68,
+      "namecheap_renewal_usd": 65.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 69.86
+    },
+    {
+      "tld": ".motorcycles",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".my",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 39.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 42.36
+    },
+    {
+      "tld": ".onl",
+      "namecheap_first_year_usd": 3.68,
+      "namecheap_renewal_usd": 29.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 32.86
+    },
+    {
+      "tld": ".rent",
+      "namecheap_first_year_usd": 5.2,
+      "namecheap_renewal_usd": 82.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 87.38
+    },
+    {
+      "tld": ".run",
+      "namecheap_first_year_usd": 3.68,
+      "namecheap_renewal_usd": 41.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 44.86
+    },
+    {
+      "tld": ".singles",
+      "namecheap_first_year_usd": 4.18,
+      "namecheap_renewal_usd": 37.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 41.36
+    },
+    {
+      "tld": ".skin",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    },
+    {
+      "tld": ".social",
+      "namecheap_first_year_usd": 4.18,
+      "namecheap_renewal_usd": 58.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 62.36
+    },
+    {
+      "tld": ".study",
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 51.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 53.36
+    },
+    {
+      "tld": ".surf",
+      "namecheap_first_year_usd": 2.18,
+      "namecheap_renewal_usd": 44.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 46.36
+    },
+    {
+      "tld": ".tattoo",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 49.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 52.36
+    },
+    {
+      "tld": ".team",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 51.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 54.86
+    },
+    {
+      "tld": ".technology",
+      "namecheap_first_year_usd": 4.18,
+      "namecheap_renewal_usd": 43.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 47.36
+    },
+    {
+      "tld": ".today",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 44.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 47.36
+    },
+    {
+      "tld": ".video",
+      "namecheap_first_year_usd": 4.98,
+      "namecheap_renewal_usd": 42.58,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 47.56
+    },
+    {
+      "tld": ".watch",
+      "namecheap_first_year_usd": 3.68,
+      "namecheap_renewal_usd": 63.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 67.36
+    },
+    {
+      "tld": ".works",
+      "namecheap_first_year_usd": 4.18,
+      "namecheap_renewal_usd": 57.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 61.36
+    },
+    {
+      "tld": ".world",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 59.68,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 62.86
+    },
+    {
+      "tld": ".wtf",
+      "namecheap_first_year_usd": 3.18,
+      "namecheap_renewal_usd": 55.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 58.36
+    },
+    {
+      "tld": ".yachts",
+      "namecheap_first_year_usd": 2,
+      "namecheap_renewal_usd": 22.18,
+      "namesilo_first_year_usd": null,
+      "namesilo_renewal_usd": null,
+      "namecheap_two_year_usd": 24.18
+    }
+  ]
+}

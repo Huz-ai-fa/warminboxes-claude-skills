@@ -43,6 +43,7 @@ Then just ask. The skills decide themselves when they apply.
 | `plugins/warminboxes-account/` | The `warminboxes-account` plugin: your own account by API key |
 | `.claude-plugin/marketplace.json` | The Claude Code marketplace that lists both |
 | `.cursor-plugin/`, `mcp.json`, `rules/` | The Cursor plugin, which loads the same skills |
+| `research/` | The studies (with data), playbooks and operator notes as citable bundles, each with a citation, a CC BY 4.0 licence and Zenodo metadata. See `research/README.md` and `ZENODO.md` |
 
 ## The skills
 
@@ -81,10 +82,12 @@ https://warminboxes.com/plugins/playbook
 **Operator notes:** about 90 rules from running fleets (the decision tree,
 the 5 → 10 → 15 ramp, full rest on a sender-side bounce spike, rest or
 replace, short sequences), each tagged with its evidence and confidence.
-`find_resources` with `type: "note"` lists them.
+`find_resources` with `type: "note"` lists them. The full set is in
+[`research/operator-notes/`](research/operator-notes/README.md).
 
 **Research:** five published studies with stable IDs, data files and
-citations. https://warminboxes.com/research
+citations. https://warminboxes.com/research. Every study, playbook and the
+operator notes is also in [`research/`](research/README.md), ready to cite.
 
 | ID | Study |
 |---|---|

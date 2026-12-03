@@ -1,0 +1,33 @@
+{
+  "id": "WI-RESEARCH-2026-005",
+  "metadata": {
+    "title": "A study of TLDs for cold email, ranked by how often they recur on abuse lists (WI-RESEARCH-2026-005)",
+    "upload_type": "dataset",
+    "description": "<p>52 top-level domains rated by how many of 8 public abuse sources name them, with registration and renewal prices at two registrars, set beside what our own sending measured by TLD.</p><p>Study ID: WI-RESEARCH-2026-005. Fieldwork: November 2026. The study page, https://warminboxes.com/blog/tld-reputation-cold-email, is the authoritative text; methodology.md is cut from it, including what the study does not show.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-11-04",
+    "version": "2026-11-04",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "domains",
+      "WI-RESEARCH-2026-005"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/blog/tld-reputation-cold-email",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report"
+      }
+    ]
+  }
+}

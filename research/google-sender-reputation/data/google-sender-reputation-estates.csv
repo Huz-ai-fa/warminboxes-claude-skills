@@ -1,0 +1,7 @@
+estate,owned,sends,refusals,blind,refusal_rate_pct
+"Azure, estate A",true,1640757,4693,false,0.286
+"Azure, aged estate",true,579788,1332,false,0.2297
+"Google, estate A",true,43364,21,false,0.0484
+"Google, estate B",true,172074,16,false,0.0093
+"Google, bought-in reseller stock",false,721109,0,true,
+Third-party SMTP,false,258467,0,true,

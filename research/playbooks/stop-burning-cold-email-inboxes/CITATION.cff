@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+type: dataset
+title: "How We Keep Domains & Inboxes Alive for a Full Year"
+abstract: "Stop burning inboxes every few weeks: the recovery protocol, warm rotation, copy and list rotation and routing behind 300 inboxes run for 12 months without deleting a domain."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-PLAYBOOK-2026-004"
+    description: "WarmInboxes playbook ID"
+  - type: url
+    value: "https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes"
+    description: "Page"
+url: "https://warminboxes.com/playbooks/stop-burning-cold-email-inboxes"
+license: CC-BY-4.0
+date-released: "2026-11-11"
+keywords:
+  - "cold email"
+  - "email deliverability"
+  - "deliverability"
+  - "playbook"

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below."
+type: dataset
+title: "Every placement test we ran on prewarmed inboxes"
+abstract: "Every new batch of prewarmed inboxes is seed-tested before it ships, and only stock clearing 95% is deployed. 8 tests, 469,331 messages scored, published whole: a live read on how hard inboxing got through 2026. Every results screen is on the page."
+authors:
+  - given-names: "Huzayfa"
+    family-names: "Majeed"
+    affiliation: "WarmInboxes"
+  - name: "WarmInboxes"
+    website: "https://warminboxes.com"
+identifiers:
+  - type: other
+    value: "WI-RESEARCH-2026-002"
+    description: "WarmInboxes study ID"
+  - type: url
+    value: "https://warminboxes.com/research/inbox-placement-log"
+    description: "Study page"
+url: "https://warminboxes.com/research/inbox-placement-log"
+license: CC-BY-4.0
+date-released: "2026-10-08"
+keywords:
+  - cold email
+  - email deliverability
+  - "placement"

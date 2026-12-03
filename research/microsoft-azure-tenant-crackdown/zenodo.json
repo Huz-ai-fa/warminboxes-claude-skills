@@ -1,0 +1,33 @@
+{
+  "id": "WI-RESEARCH-2026-004",
+  "metadata": {
+    "title": "Microsoft’s Azure tenant crackdown and the 550 5.7.237 bounce: what three fleets showed (WI-RESEARCH-2026-004)",
+    "upload_type": "dataset",
+    "description": "<p>From 29 October 2026, senders across sequencers began seeing a new Microsoft bounce, 550 5.7.237, and the worst hit had whole tenants refused with 550 5.7.708. Segment 1, 1,500+ customer tenants at 25 users: no blocks, no licence wipes. Segment 2, 142 dense tenants at 50 or 100 users: outbound refused from 20 October, half of all mail bouncing at worst, back under 1% by November. Segment 3, our own fleet: a step, still around 1%. Tenants younger than 10 to 14 days look like the line.</p><p>Study ID: WI-RESEARCH-2026-004. Fieldwork: 20 October to 8 November 2026. The study page, https://warminboxes.com/research/microsoft-azure-tenant-crackdown, is the authoritative text; methodology.md is cut from it, including what the study does not show.</p>",
+    "creators": [
+      {
+        "name": "Majeed, Huzayfa",
+        "affiliation": "WarmInboxes"
+      }
+    ],
+    "access_right": "open",
+    "license": "cc-by-4.0",
+    "publication_date": "2026-11-06",
+    "version": "2026-11-06",
+    "language": "eng",
+    "keywords": [
+      "cold email",
+      "email deliverability",
+      "microsoft",
+      "WI-RESEARCH-2026-004"
+    ],
+    "related_identifiers": [
+      {
+        "scheme": "url",
+        "identifier": "https://warminboxes.com/research/microsoft-azure-tenant-crackdown",
+        "relation": "isSupplementTo",
+        "resource_type": "publication-report"
+      }
+    ]
+  }
+}
