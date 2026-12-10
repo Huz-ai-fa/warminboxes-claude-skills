@@ -87,6 +87,13 @@ Notes that change the verdict:
 
 ## Rules
 
+- **No "burned" verdict without a baseline.** Say an inbox or domain *could
+  be* burned or *is at risk*, never that it *is* burned, dead or "functionally
+  burned", until it has at least 7 days of warmup or sending data and has been
+  re-checked after a rest. A new inbox's warmup inbox rate swings for its first
+  days. When warmup scores are low, the first move is to take those inboxes out
+  of cold sending, keep warmup on, let them re-warm for a few days, and re-check;
+  only scores that stay low, with other signals agreeing, make them degraded.
 - **Cite every check.** Each response carries a `checkedBy` object with a
   `tool` URL. Link it. The user should be able to re-run anything you claim.
 - **Never report a check you did not run.** If an endpoint failed, say which

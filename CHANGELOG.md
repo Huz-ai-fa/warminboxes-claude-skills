@@ -10,6 +10,11 @@
   or a config to paste: this plugin does not declare that server, so the skill
   points to the `warminboxes-account` plugin, which does, and to the docs.
 - `plugin.json` names the listing icon.
+- `inbox-checker` and `cold-email-playbook` gain a rule: no "burned" verdict
+  without at least 7 days of warmup or sending data and a re-check after a
+  rest. Low warmup scores on young inboxes mean pull them from cold sending,
+  let them re-warm for a few days, and re-check; say "could be burned", not
+  "burned".
 
 ## Research · 2026-12-03
 
