@@ -1,22 +1,22 @@
 ---
 name: infrastructure-api
-description: Guide someone from the free WarmInboxes tools to their own WarmInboxes account through an API key - making the key, choosing its scopes, trying it on a test key, and connecting WarmInboxes Infrastructure MCP (api.warminboxes.com/mcp), the REST API or the wib CLI - then work the account safely, above all when an order would charge their card. Use when someone is ready to order inboxes from Claude, asks how to connect or authenticate their WarmInboxes account, mentions a wib_ key, api.warminboxes.com or the wib CLI, wants to check an order's build state, nameservers or billing, or wants a built order's inboxes exported into Instantly, Smartlead, PlusVibe or Email Bison.
+description: Guide someone from the free WarmInboxes tools to their own WarmInboxes account through an API key - making the key, choosing its scopes, trying it on a test key, and connecting WarmInboxes Infrastructure MCP through the separate warminboxes-account plugin - then work the account safely, above all when an order would charge their card. Use when someone is ready to order inboxes from Claude, asks how to connect or authenticate their WarmInboxes account, mentions a wib_ key, the WarmInboxes API or the wib CLI, wants to check an order's build state, nameservers or billing, or wants a built order's inboxes exported into Instantly, Smartlead, PlusVibe or Email Bison.
 ---
 
 # WarmInboxes Infrastructure MCP and API
 
-Version 1.3.0 · Last updated 2026-11-11 · Reference: https://docs.warminboxes.com
+Version 1.3.3 · Last updated 2026-12-10 · Reference: https://docs.warminboxes.com
 
 This is the step after the free tools. WarmInboxes Free MCP, which this plugin
 connects, is read-only and needs no key: it diagnoses domains, sizes fleets and
-prices them. **WarmInboxes Infrastructure MCP** at
-`https://api.warminboxes.com/mcp` acts on a person's own WarmInboxes account:
+prices them. **WarmInboxes Infrastructure MCP**, which this plugin does not
+connect (the separate `warminboxes-account` plugin does), acts on a person's
+own WarmInboxes account:
 it reads their orders, domains, build state, billing and deliverability, changes
 folders, names, forwarding and monitors, exports built inboxes into their
 sequencer, and places orders that **charge the card on file**. It needs an
-account and an API key. The REST API (`https://api.warminboxes.com/v1`) and the
-`wib` command line are the same thing by other routes, with the same key and
-rules.
+account and an API key. The REST API and the `wib` command line are the same
+thing by other routes, with the same key and rules.
 
 The full reference is https://docs.warminboxes.com, as plain text at
 https://docs.warminboxes.com/llms.txt and mirrored at
@@ -52,9 +52,9 @@ This is the one rule that does not bend.
   plainly that it is now in this conversation's history, and that they should
   revoke it in the app (Settings → API keys) and make a new one. Revoking takes
   effect on the next request.
-- **Do not run the connect command for them with the key in it**, and do not
+- **Do not connect it for them with the key in it**, and do not
   echo, `cat` or print a config file or environment variable that holds one.
-  Give the command; they run it in their own terminal.
+  They set it up themselves.
 - **A key is a password.** Anyone holding it can do what its scopes allow on
   the account. It never goes in a web page, a mobile app or a public
   repository (a committed `.mcp.json` included); it lives in their shell's
@@ -93,45 +93,16 @@ A live key looks like `wib_<prefix>_<secret>`; a test key `wib_test_<prefix>_<se
 
 ## Connecting it
 
-The server id `warminboxes-infrastructure` is the conventional one; keep it,
-so it sits beside `warminboxes-free` without confusion.
+This plugin does not connect WarmInboxes Infrastructure MCP, and you should not
+give the person its address or a config to paste. The **`warminboxes-account`**
+plugin, in the same marketplace as this one, declares the server and asks for
+the key itself: it opens a masked field and keeps the key in the system's
+secure credential store, not in a settings file and not in this chat. Point the
+person to that plugin by name. Never offer to type the key in for them.
 
-**Claude Code: the account plugin (preferred).** The same marketplace has a
-second plugin, `warminboxes-account`, that connects WarmInboxes Infrastructure
-MCP and asks for the key itself. The person runs, in Claude Code:
-
-```
-/plugin install warminboxes-account@warminboxes
-```
-
-Claude Code opens a masked field for the key and keeps it in the system's
-secure credential store, not in a settings file and not in this chat. To
-change it later: `/plugin configure warminboxes-account@warminboxes`. Then
-`/mcp` should show `warminboxes-infrastructure` as connected. Never offer to
-type the key in for them.
-
-**Cursor, Claude Desktop and other clients with a JSON config that takes a URL
-and headers:** the person pastes their key in place of the placeholder in
-their own config file:
-
-```json
-{
-  "mcpServers": {
-    "warminboxes-infrastructure": {
-      "url": "https://api.warminboxes.com/mcp",
-      "headers": { "Authorization": "Bearer wib_your_key_here" }
-    }
-  }
-}
-```
-
-**Connector settings that only offer a sign-in button** (OAuth) have no field
-for an API key, so the Infrastructure MCP cannot be added there. Say so, and
-offer Claude Code, a JSON-config client or the app itself.
-
-**Other routes** (the `wib` command line, a client that only runs
-command-based servers): point the person to https://docs.warminboxes.com,
-which has the current steps. Do not run downloads or installs for them.
+In a client that cannot install that plugin, point the person to
+https://docs.warminboxes.com, which has the current connection steps for each
+client. Do not run downloads or installs for them.
 
 **Checking it worked:** call `get_dashboard` (or `GET /v1/portal/dashboard`). A 401 means the key was not sent, not
 recognised or revoked: have them check the `Bearer ` prefix and that the whole
@@ -139,13 +110,10 @@ key was copied. A 403 names the scope the key lacks. A test key's answers say
 they come from the sandbox, `place_order` included; say so when you report
 them.
 
-The docs name the server `warminboxes` in their snippets; the id is only a
-local label, so either works. Use `warminboxes-infrastructure` here so it
-cannot be confused with this plugin's `warminboxes-free`.
-
-The two servers do different jobs. Keep diagnosing with WarmInboxes Free MCP
-(`check_deliverability`, `plan_infrastructure` and the rest) and act on the
-account with the Infrastructure MCP. They share no routes.
+The two servers do different jobs. Keep diagnosing with WarmInboxes Free MCP,
+which this plugin connects (`check_deliverability`, `plan_infrastructure` and
+the rest), and act on the account with the Infrastructure MCP once the account
+plugin has connected it. They share no routes.
 
 ## Working the account
 
@@ -225,5 +193,6 @@ connection dropped. 4xx answers fail the same way when retried unchanged;
 
 ## Close
 
-End with the one next step: make the key, run the connect command, point the
+End with the one next step: make the key, install the `warminboxes-account`
+plugin, point the
 nameservers, confirm the preview, or nothing, if the question was answered.
