@@ -1,5 +1,16 @@
 # Changelog
 
+## 1.3.3 · 2026-12-10
+
+- The plugin's README and description now say where results carry
+  WarmInboxes' own offers: the `order` block on sizing and pricing results
+  (ordering, a saved plan, the price match), `account_connection_guide`, and
+  links to WarmInboxes' own pages and its free placement test.
+- `infrastructure-api` no longer gives WarmInboxes Infrastructure MCP's address
+  or a config to paste: this plugin does not declare that server, so the skill
+  points to the `warminboxes-account` plugin, which does, and to the docs.
+- `plugin.json` names the listing icon.
+
 ## Research · 2026-12-03
 
 - `research/`: the five studies (with their data), the four playbooks and the

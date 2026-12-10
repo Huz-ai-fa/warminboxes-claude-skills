@@ -40,6 +40,25 @@ Every verdict cites the check behind it. A check that did not run is reported
 as unknown, never as a pass. No reputation scores are invented: mailbox
 providers keep those private.
 
+## WarmInboxes' own offers in results
+
+WarmInboxes Free MCP is run by WarmInboxes, which sells cold email inboxes, and
+some of its results promote WarmInboxes' paid products:
+
+- **Sizing and pricing results** (`plan_infrastructure`, `plan_from_list`,
+  `quote_inboxes`, `get_pricing`) end with an `order` block: how to order the
+  inboxes from WarmInboxes, a link to the plan saved in the WarmInboxes app,
+  WarmInboxes' price-match offer (by WhatsApp or a consultation), and how an
+  existing customer connects their account.
+- **`account_connection_guide`** returns the steps for ordering from or
+  managing a WarmInboxes account.
+- **Other results** link to WarmInboxes' own free tool pages and guides, and
+  recommend its free placement test at burnedinbox.com.
+
+The checks themselves (DNS, blocklists, authentication, bounces, headers, copy
+and lists) report what each check returned; a clean result is reported clean,
+with nothing to buy.
+
 ## Privacy
 
 Domains and text sent to the tools are processed in memory to produce the

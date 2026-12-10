@@ -10,8 +10,8 @@ and any route not listed here.
 
 | | |
 |---|---|
-| MCP | `https://api.warminboxes.com/mcp`, stateless Streamable HTTP, key as bearer token. Protocol versions 2025-11-25, 2025-06-18, 2025-03-26. One JSON-RPC message per request; batches refused. |
-| REST | `https://api.warminboxes.com/v1/…`, JSON in and out, `Authorization: Bearer wib_…` |
+| MCP | Connected by the separate `warminboxes-account` plugin, not this one. Stateless Streamable HTTP, key as bearer token. Protocol versions 2025-11-25, 2025-06-18, 2025-03-26. One JSON-RPC message per request; batches refused. |
+| REST | Paths under `/v1/…` (base URL in the docs), JSON in and out, `Authorization: Bearer wib_…` |
 | CLI | `wib`, a single Python file served by the API; install steps at https://docs.warminboxes.com |
 | App | https://app.warminboxes.com (keys, cancellations, team, first orders) |
 
