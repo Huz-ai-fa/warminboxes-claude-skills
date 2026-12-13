@@ -5,7 +5,7 @@ description: Set up warm rotation for cold email inboxes - split them into two t
 
 # Warm rotation
 
-Version 1.3.0 · Last updated 2026-11-11 · Method: https://warminboxes.com/warm-rotation
+Version 1.3.4 · Last updated 2026-12-13 · Method: warm rotation (`plan_rotation`)
 
 Half the inboxes carry new outreach while the other half rest on follow-ups,
 then they swap. It is the simplest way WarmInboxes has found to keep inboxes
@@ -21,9 +21,8 @@ plan_rotation { "inboxes": 60, "sendsPerDay": 300, "sequenceDays": 12 }
 ```
 
 It returns the two batches, the swap cycle and why, the steps and list
-rotation. `cadenceWeeks` overrides the cycle if the person wants one.
-The page version is https://warminboxes.com/inbox-rotation-planner, and the
-method in full is https://warminboxes.com/warm-rotation.
+rotation. `cadenceWeeks` overrides the cycle if the person wants one. Its
+`checkedBy` names the page version and the method in full.
 
 ## The method
 
