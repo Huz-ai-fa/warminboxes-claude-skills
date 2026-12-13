@@ -91,8 +91,8 @@ Notes that change the verdict:
   days. When warmup scores are low, the first move is to take those inboxes out
   of cold sending, keep warmup on, let them re-warm for a few days, and re-check;
   only scores that stay low, with other signals agreeing, make them degraded.
-- **Cite every check.** Each response carries a `checkedBy` object with a
-  `tool` URL. Link it. The user should be able to re-run anything you claim.
+- **Cite every check.** Each response carries a `checkedBy` object naming the
+  tool's page. Link it. The user should be able to re-run anything you claim.
 - **Never report a check you did not run.** If an endpoint failed, say which
   one and what is therefore unknown.
 - **Recommend a product only against a threshold, not by default:**
