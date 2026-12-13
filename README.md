@@ -15,7 +15,7 @@ WarmInboxes' operators do, with the research behind every call.
 - **When you're ready for your own account**, a second plugin connects it with
   an API key, stored in your system's credential store, never in the chat.
 
-Version 1.3.4, updated 2026-12-13.
+Version 1.3.5, updated 2026-12-14.
 
 ## Install
 

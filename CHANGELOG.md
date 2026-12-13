@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.3.5 · 2026-12-14
+
+- The directory refused 1.3.4 on `plugin.json`, `.mcp.json` and the README:
+  web addresses may stay in those files and link fields only while no other
+  text names one of them. The plugin description no longer names the README,
+  the README no longer names the licence file, and two skills no longer use
+  words that read as a field or file name.
+
 ## 1.3.4 · 2026-12-13
 
 - The directory refused 1.3.3 for web addresses and commands in the plugin's

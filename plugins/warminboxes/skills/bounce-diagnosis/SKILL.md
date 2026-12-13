@@ -41,7 +41,7 @@ The categories that change the answer:
 - **`550 5.7.708` "Access denied, traffic not accepted from this IP"**: the
   Microsoft tenant's outbound is refused outright, not one message. In
   WarmInboxes' Azure study it hit dense tenants (50 to 100 users) from 20
-  October 2026 and lifted within about two weeks; no licence was suspended.
+  October 2026 and lifted within about two weeks; no user seat was taken away.
   Stop sending from that tenant and move volume to older tenants. The Azure
   study is in `find_resources`.
 - **`550 5.7.237`**: appeared from 29 October 2026 on Azure tenants used for
