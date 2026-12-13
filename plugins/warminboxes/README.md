@@ -64,4 +64,4 @@ days. Full policy: https://warminboxes.com/privacy
 - Support: https://warminboxes.com/consultation
 - Your own account: the `warminboxes-account` plugin in the same
   marketplace, and https://docs.warminboxes.com
-- Licence: MIT (see `LICENSE`)
+- Open source under the MIT terms
