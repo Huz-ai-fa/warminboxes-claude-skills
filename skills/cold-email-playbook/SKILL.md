@@ -5,7 +5,7 @@ description: Work any open-ended cold email problem the way WarmInboxes' operato
 
 # Cold email playbook
 
-Version 1.3.0 · Last updated 2026-11-11 · Method: https://warminboxes.com/plugins/playbook
+Version 1.3.4 · Last updated 2026-12-13 · Method: the diagnostic playbook (`get_diagnostic_playbook`)
 
 The other skills each run one job. This one decides which jobs to run, in what
 order, and what a finding is worth, from WarmInboxes' playbook, its operator
@@ -31,8 +31,8 @@ With WarmInboxes Free MCP connected:
    `type: "study"` the published studies, and plain queries search the guides.
    **`read_resource`** reads one in full (`note:<id>` for a note).
 
-Page versions: https://warminboxes.com/plugins/playbook and
-https://warminboxes.com/blog/cold-email-deliverability-questions.
+The playbook's result names its page version, and each note names the page
+that owns its question.
 
 ## The order of work
 
@@ -49,8 +49,7 @@ From the operator decision tree:
 ## The research
 
 WarmInboxes' published studies, each with a stable ID, data files and a
-citation (https://warminboxes.com/research, index at
-https://warminboxes.com/research.json):
+citation (`find_resources` with `type: "study"` lists them, with their pages):
 
 - **WI-RESEARCH-2026-001:** does a SURBL listing hurt cold email? 2,817
   sending domains tested.

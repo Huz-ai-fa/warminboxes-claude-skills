@@ -5,7 +5,7 @@ description: Read bounce messages and email headers and say what they mean - bad
 
 # Bounce diagnosis
 
-Version 1.3.0 · Last updated 2026-11-11 · Method: https://warminboxes.com/plugins/playbook
+Version 1.3.4 · Last updated 2026-12-13 · Method: the diagnostic playbook (`get_diagnostic_playbook`)
 
 The first job with bounces is to **classify them before anything else**. A list
 problem and a sender problem look the same on a dashboard and need opposite
@@ -25,8 +25,7 @@ With WarmInboxes Free MCP connected (it is, when these skills come from the
 | A domain named in the bounces | `check_domain_reputation`, then `check_blacklist` |
 | "Is it the list?" | `verify_email` on a sample of the bounced addresses |
 
-Without the server, the same tools are pages: https://warminboxes.com/bounce-analyzer
-and https://warminboxes.com/deliverability-tools.
+Each result's `checkedBy` names the page that does the same job in a browser.
 
 ## Reading the codes
 
@@ -43,8 +42,8 @@ The categories that change the answer:
   Microsoft tenant's outbound is refused outright, not one message. In
   WarmInboxes' Azure study it hit dense tenants (50 to 100 users) from 20
   October 2026 and lifted within about two weeks; no licence was suspended.
-  Stop sending from that tenant and move volume to older tenants.
-  https://warminboxes.com/research/microsoft-azure-tenant-crackdown
+  Stop sending from that tenant and move volume to older tenants. The Azure
+  study is in `find_resources`.
 - **`550 5.7.237`**: appeared from 29 October 2026 on Azure tenants used for
   cold email. **Microsoft has not documented what it means**; say so. Treat a
   wave of it as a tenant-level warning: cut that tenant's volume and users
@@ -75,7 +74,7 @@ From the operator rules (`find_resources` with type `note` has them all):
 - **Never call a domain burned** on bounces alone. Say what was observed, and
   label anything else as a hypothesis.
 - **The Spamhaus DBL is not queried.** Report it as not checked and point to
-  https://check.spamhaus.org.
+  Spamhaus's own lookup (`spamhaus_dbl_guidance` returns the link).
 - **Recommend new infrastructure only** when the bounces name the domain or
   tenant itself and a rest has failed or cannot be afforded. Then size it with
   the infrastructure-planner skill.
