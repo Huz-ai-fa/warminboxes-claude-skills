@@ -5,7 +5,7 @@ description: Check cold email copy and a campaign before it sends - spam trigger
 
 # Cold email copy
 
-Version 1.3.0 · Last updated 2026-11-11 · Method: https://warminboxes.com/plugins/playbook
+Version 1.3.4 · Last updated 2026-12-13 · Method: the diagnostic playbook (`get_diagnostic_playbook`)
 
 In WarmInboxes' fleets the quickest way to burn a domain is recipients marking
 mail as spam, and warmup, DNS and rotation do not outrun it. So copy is checked
@@ -16,16 +16,18 @@ usually a copy or list problem.
 
 With WarmInboxes Free MCP connected:
 
-| Job | Tool | Page |
-|---|---|---|
-| Spam triggers, tone and structure in the copy | `analyze_cold_email` | https://warminboxes.com/spam-checker |
-| A whole campaign before launch (copy, links, footer, tags) | `audit_campaign` | https://warminboxes.com/pre-send-checker |
-| How the subject and opener show in the inbox | `preview_inbox` | https://warminboxes.com/inbox-previewer |
-| HTML: Gmail clipping, links and tracking pixels | `analyze_email_html` | https://warminboxes.com/email-link-scanner |
-| Spintax and merge tags render without gaps | `expand_spintax` | https://warminboxes.com/spintax-tester |
-| The click-tracking domain is set up right | `check_tracking_domain` | https://warminboxes.com/tracking-domain-checker |
-| An opt-out footer | `generate_unsubscribe` | https://warminboxes.com/unsubscribe-generator |
-| Help writing it | `cold_email_writing_resources` (sends to https://warminboxes.com/AI) | |
+| Job | Tool |
+|---|---|
+| Spam triggers, tone and structure in the copy | `analyze_cold_email` |
+| A whole campaign before launch (copy, links, footer, tags) | `audit_campaign` |
+| How the subject and opener show in the inbox | `preview_inbox` |
+| HTML: Gmail clipping, links and tracking pixels | `analyze_email_html` |
+| Spintax and merge tags render without gaps | `expand_spintax` |
+| The click-tracking domain is set up right | `check_tracking_domain` |
+| An opt-out footer | `generate_unsubscribe` |
+| Help writing it | `cold_email_writing_resources` (returns where to get it) |
+
+Each result's `checkedBy` names the page that does the same job in a browser.
 
 The text tools process only what they are given, in memory, and store nothing.
 
@@ -52,8 +54,7 @@ New copy, list, offer or segment starts at **5 cold emails per inbox a day**,
 then 10, then 15, each step only while replies and bounces hold. Before a
 change to the whole fleet, send the real email at least three times to your
 own inboxes on the recipient's provider; if most land in spam, stop cold on
-that inbox and fix the copy first. The free placement test is
-https://burnedinbox.com.
+that inbox and fix the copy first. For that, use the free placement test (`burned_inbox_guidance` returns the link).
 
 ## Rules
 

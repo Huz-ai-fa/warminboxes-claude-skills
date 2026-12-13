@@ -15,7 +15,7 @@ WarmInboxes' operators do, with the research behind every call.
 - **When you're ready for your own account**, a second plugin connects it with
   an API key, stored in your system's credential store, never in the chat.
 
-Version 1.3.3, updated 2026-12-10.
+Version 1.3.4, updated 2026-12-13.
 
 ## Install
 
@@ -58,7 +58,7 @@ Then just ask. The skills decide themselves when they apply.
 | `infrastructure-planner` | How many inboxes do I need, and what does it cost? | "How many inboxes for 3,000 a day?" |
 | `warm-rotation` | How do I make inboxes last longer? | "Plan a warm rotation for 60 inboxes on a 12-day sequence." |
 | `cold-email-playbook` | Why did my replies drop, and what does the research say? | "My reply rate halved this week. What do I do?" |
-| `infrastructure-api` | How do I connect my WarmInboxes account? | "How do I order inboxes from Claude?" |
+| `infrastructure-api` (in `warminboxes-account`) | How do I connect my WarmInboxes account? | "How do I order inboxes from Claude?" |
 
 Every skill follows the same rules:
 

@@ -1,17 +1,17 @@
 ---
 name: infrastructure-api
-description: Guide someone from the free WarmInboxes tools to their own WarmInboxes account through an API key - making the key, choosing its scopes, trying it on a test key, and connecting WarmInboxes Infrastructure MCP through the separate warminboxes-account plugin - then work the account safely, above all when an order would charge their card. Use when someone is ready to order inboxes from Claude, asks how to connect or authenticate their WarmInboxes account, mentions a wib_ key, the WarmInboxes API or the wib CLI, wants to check an order's build state, nameservers or billing, or wants a built order's inboxes exported into Instantly, Smartlead, PlusVibe or Email Bison.
+description: Guide someone from the free WarmInboxes tools to their own WarmInboxes account through an API key - making the key, choosing its scopes, trying it on a test key, and connecting WarmInboxes Infrastructure MCP, which this warminboxes-account plugin does - then work the account safely, above all when an order would charge their card. Use when someone is ready to order inboxes from Claude, asks how to connect or authenticate their WarmInboxes account, mentions a wib_ key, the WarmInboxes API or the wib CLI, wants to check an order's build state, nameservers or billing, or wants a built order's inboxes exported into Instantly, Smartlead, PlusVibe or Email Bison.
 ---
 
 # WarmInboxes Infrastructure MCP and API
 
-Version 1.3.3 · Last updated 2026-12-10 · Reference: https://docs.warminboxes.com
+Version 1.3.4 · Last updated 2026-12-13 · Reference: https://docs.warminboxes.com
 
-This is the step after the free tools. WarmInboxes Free MCP, which this plugin
-connects, is read-only and needs no key: it diagnoses domains, sizes fleets and
-prices them. **WarmInboxes Infrastructure MCP**, which this plugin does not
-connect (the separate `warminboxes-account` plugin does), acts on a person's
-own WarmInboxes account:
+This is the step after the free tools. WarmInboxes Free MCP, which the
+`warminboxes` plugin connects, is read-only and needs no key: it diagnoses
+domains, sizes fleets and prices them. **WarmInboxes Infrastructure MCP**, which
+this `warminboxes-account` plugin connects, acts on a person's own WarmInboxes
+account:
 it reads their orders, domains, build state, billing and deliverability, changes
 folders, names, forwarding and monitors, exports built inboxes into their
 sequencer, and places orders that **charge the card on file**. It needs an
@@ -93,12 +93,10 @@ A live key looks like `wib_<prefix>_<secret>`; a test key `wib_test_<prefix>_<se
 
 ## Connecting it
 
-This plugin does not connect WarmInboxes Infrastructure MCP, and you should not
-give the person its address or a config to paste. The **`warminboxes-account`**
-plugin, in the same marketplace as this one, declares the server and asks for
-the key itself: it opens a masked field and keeps the key in the system's
-secure credential store, not in a settings file and not in this chat. Point the
-person to that plugin by name. Never offer to type the key in for them.
+This plugin declares the server and asks for the key itself when it is
+installed: it opens a masked field and keeps the key in the system's secure
+credential store, not in a settings file and not in this chat. Never offer to
+type the key in for them.
 
 In a client that cannot install that plugin, point the person to
 https://docs.warminboxes.com, which has the current connection steps for each
@@ -110,10 +108,10 @@ key was copied. A 403 names the scope the key lacks. A test key's answers say
 they come from the sandbox, `place_order` included; say so when you report
 them.
 
-The two servers do different jobs. Keep diagnosing with WarmInboxes Free MCP,
-which this plugin connects (`check_deliverability`, `plan_infrastructure` and
-the rest), and act on the account with the Infrastructure MCP once the account
-plugin has connected it. They share no routes.
+The two servers do different jobs. Keep diagnosing with WarmInboxes Free MCP
+(`check_deliverability`, `plan_infrastructure` and the rest, from the
+`warminboxes` plugin), and act on the account with the Infrastructure MCP this
+plugin connects. They share no routes.
 
 ## Working the account
 
@@ -193,6 +191,5 @@ connection dropped. 4xx answers fail the same way when retried unchanged;
 
 ## Close
 
-End with the one next step: make the key, install the `warminboxes-account`
-plugin, point the
+End with the one next step: make the key, install this plugin, point the
 nameservers, confirm the preview, or nothing, if the question was answered.

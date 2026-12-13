@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.3.4 · 2026-12-13
+
+- The directory refused 1.3.3 for web addresses and commands in the plugin's
+  text. The nine skills in `plugins/warminboxes` now carry no web address,
+  command or raw endpoint: they name the WarmInboxes Free MCP tool for each
+  job, and each tool's result links its own page (`checkedBy`). The fallback
+  instructions for calling the endpoints without the server are gone, as the
+  plugin always connects it.
+- `infrastructure-api` moves to `plugins/warminboxes-account` (1.1.0), the
+  plugin that declares WarmInboxes Infrastructure MCP; Cursor still loads it.
+- The plugin README no longer carries install commands; this README does.
+
 ## 1.3.3 · 2026-12-10
 
 - The plugin's README and description now say where results carry

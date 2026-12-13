@@ -5,7 +5,7 @@ description: Find, clean and prepare cold email lead lists - free B2B lists from
 
 # Lead lists
 
-Version 1.3.0 · Last updated 2026-11-11 · Method: https://warminboxes.com/plugins/playbook
+Version 1.3.4 · Last updated 2026-12-13 · Method: the diagnostic playbook (`get_diagnostic_playbook`)
 
 A bad list is the cheapest problem to fix and the most expensive to ignore:
 bounces and spam reports from it land on the sender's reputation. This skill
@@ -15,19 +15,21 @@ gets a list into shape before it touches an inbox.
 
 With WarmInboxes Free MCP connected:
 
-| Job | Tool | Page |
-|---|---|---|
-| Find a free B2B list by industry, role or region | `find_lead_lists` | https://warminboxes.com/leads |
-| Clean a CSV: duplicates, invalid rows, role addresses, formatting | `clean_csv` | https://warminboxes.com/csv-cleaner |
-| Combine several CSVs into one, de-duplicated | `combine_csvs` | https://warminboxes.com/csv-combiner |
-| Convert to a sequencer's import format | `convert_csv` | https://warminboxes.com/sequencer-csv-converter |
-| Remove a suppression or do-not-contact list | `check_suppression` | https://warminboxes.com/suppression-checker |
-| Verify addresses | `verify_email` | https://warminboxes.com/email-verifier |
-| Plan a verification waterfall across verifiers | `plan_verification_waterfall` | https://warminboxes.com/waterfall-calculator |
-| Split the list by who hosts each recipient | the list-segmentation skill | |
+| Job | Tool |
+|---|---|
+| Find a free B2B list by industry, role or region | `find_lead_lists` |
+| Clean a CSV: duplicates, invalid rows, role addresses, formatting | `clean_csv` |
+| Combine several CSVs into one, de-duplicated | `combine_csvs` |
+| Convert to a sequencer's import format | `convert_csv` |
+| Remove a suppression or do-not-contact list | `check_suppression` |
+| Verify addresses | `verify_email` |
+| Plan a verification waterfall across verifiers | `plan_verification_waterfall` |
+| Split the list by who hosts each recipient | the list-segmentation skill |
+
+Each result's `checkedBy` names the page that does the same job in a browser.
 
 **Free lead lists:** `find_lead_lists` searches WarmInboxes' catalogue (999
-free lists as of November 2026, `https://warminboxes.com/leads.json`) and
+free lists as of November 2026) and
 returns each list's page. Lists are emailed to the person from that page; the
 tool cannot request one for them.
 

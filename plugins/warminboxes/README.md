@@ -2,16 +2,8 @@
 
 **Cold email deliverability and infrastructure, done by Claude directly.**
 
-```
-/plugin install warminboxes --marketplace Huz-ai-fa/warminboxes-claude-skills
-```
-
-On Claude Code before 2.1.275, add the marketplace first:
-`/plugin marketplace add Huz-ai-fa/warminboxes-claude-skills`, then
-`/plugin install warminboxes@warminboxes`.
-
-Installing this plugin connects **WarmInboxes Free MCP**
-(`https://warminboxes.com/mcp`): 52 read-only tools, no API key, no sign-up.
+This plugin connects **WarmInboxes Free MCP**
+(`https://warminboxes.com/mcp`): 52 read-only tools, no account and no sign-up.
 They cover:
 
 - live DNS, blocklist and authentication checks;
@@ -21,7 +13,7 @@ They cover:
 - inbox fleet sizing, warm rotation and pricing;
 - WarmInboxes' diagnostic playbook and published research.
 
-It also adds ten skills that teach Claude how to use those tools well:
+It also adds nine skills that teach Claude how to use those tools well:
 
 | Skill | Answers |
 |---|---|
@@ -34,7 +26,6 @@ It also adds ten skills that teach Claude how to use those tools well:
 | `infrastructure-planner` | How many inboxes do I need, and what does it cost? |
 | `warm-rotation` | How do I make inboxes last longer? |
 | `cold-email-playbook` | Why did my replies drop, and what does the research say? |
-| `infrastructure-api` | How do I connect my WarmInboxes account? |
 
 Every verdict cites the check behind it. A check that did not run is reported
 as unknown, never as a pass. No reputation scores are invented: mailbox
@@ -71,6 +62,6 @@ days. Full policy: https://warminboxes.com/privacy
 
 - Documentation: https://warminboxes.com/skills
 - Support: https://warminboxes.com/consultation
-- Your own account (API key): the `warminboxes-account` plugin in the same
+- Your own account: the `warminboxes-account` plugin in the same
   marketplace, and https://docs.warminboxes.com
 - Licence: MIT (see `LICENSE`)

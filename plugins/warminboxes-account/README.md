@@ -19,6 +19,6 @@ https://app.warminboxes.com under Settings, then API keys; start with a test
 key, which uses a sandbox and charges nothing. To change it:
 `/plugin configure warminboxes-account@warminboxes`.
 
-Pair it with the `warminboxes` plugin, whose `infrastructure-api` skill tells
-Claude how to work the account safely. Full reference:
+Its `infrastructure-api` skill tells Claude how to work the account safely.
+Pair it with the `warminboxes` plugin for the free diagnostics. Full reference:
 https://docs.warminboxes.com. Licence: MIT (see `LICENSE`).
