@@ -1,5 +1,11 @@
 # Changelog
 
+## Cold Email Inboxes 1.0.0 · 2026-12-28
+
+- New plugin in `plugins/cold-email-inboxes/`: seven skills over WarmInboxes
+  Free MCP, the signed-in WarmInboxes account server and Deliverability
+  Monitor. It cannot place an order. No change to the other plugins.
+
 ## 1.3.5 · 2026-12-14
 
 - The directory refused 1.3.4 on `plugin.json`, `.mcp.json` and the README:

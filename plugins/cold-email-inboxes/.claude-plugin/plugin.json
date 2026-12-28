@@ -1,0 +1,33 @@
+{
+  "name": "cold-email-inboxes",
+  "displayName": "Cold Email Inboxes",
+  "version": "1.0.0",
+  "description": "Cold email needs warm inboxes. WarmInboxes is your go-to platform to build and manage Google, Microsoft and Azure inboxes for cold email, with advanced deliverability monitoring and free checks. Ask Claude to size the inboxes and domains you need, follow your orders from build to sequencer, check a campaign before launch, see which mailboxes and domains are healthy or at risk, and check any domain, bounce, header, draft or lead list. The free checks need no account. Claude cannot buy anything: you place orders yourself in the WarmInboxes app. Made by WarmInboxes, which sells inboxes: sizing and pricing results include its own offer, and results for at-risk mailboxes can link to its paid replacements.",
+  "author": {
+    "name": "WarmInboxes",
+    "email": "support@warminboxes.com",
+    "url": "https://warminboxes.com"
+  },
+  "homepage": "https://warminboxes.com",
+  "repository": "https://github.com/Huz-ai-fa/warminboxes-claude-skills",
+  "documentationUrl": "https://docs.warminboxes.com",
+  "supportUrl": "https://warminboxes.com/consultation",
+  "privacyPolicyUrl": "https://warminboxes.com/privacy",
+  "termsOfServiceUrl": "https://warminboxes.com/terms",
+  "license": "MIT",
+  "icon": "./icon.png",
+  "keywords": [
+    "cold-email",
+    "deliverability",
+    "inboxes",
+    "domains",
+    "email-infrastructure",
+    "monitoring",
+    "spf",
+    "dkim",
+    "dmarc",
+    "google-workspace",
+    "microsoft-365",
+    "azure"
+  ]
+}
