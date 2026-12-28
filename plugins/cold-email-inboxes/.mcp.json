@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "warminboxes-free": {
+      "type": "http",
+      "url": "https://warminboxes.com/mcp"
+    },
+    "warminboxes-account": {
+      "type": "http",
+      "url": "https://api.warminboxes.com/mcp/manage"
+    },
+    "deliverability-monitor": {
+      "type": "http",
+      "url": "https://app.deliverabilitymonitor.com/mcp"
+    }
+  }
+}

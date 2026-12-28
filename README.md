@@ -41,6 +41,7 @@ Then just ask. The skills decide themselves when they apply.
 |---|---|
 | `plugins/warminboxes/` | The `warminboxes` plugin: WarmInboxes Free MCP and the ten skills (in `skills/`) |
 | `plugins/warminboxes-account/` | The `warminboxes-account` plugin: your own account by API key |
+| `plugins/cold-email-inboxes/` | The Cold Email Inboxes plugin: planning, your own account by sign-in, and monitoring. To be submitted to the Claude directory on its own; not in the marketplace yet |
 | `.claude-plugin/marketplace.json` | The Claude Code marketplace that lists both |
 | `.cursor-plugin/`, `mcp.json`, `rules/` | The Cursor plugin, which loads the same skills |
 | `research/` | The studies (with data), playbooks and operator notes as citable bundles, each with a citation, a CC BY 4.0 licence and Zenodo metadata. See `research/README.md` and `ZENODO.md` |
